@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@fielddaylabs/signaldock-sdk": "1.0.2",
+    "@fielddaylabs/conduit-sdk": "file:vendor/conduit/fielddaylabs-conduit-sdk-0.1.1.tgz",
     "@react-three/drei": "latest",
     "@react-three/fiber": "latest",
     "@types/three": "latest",
