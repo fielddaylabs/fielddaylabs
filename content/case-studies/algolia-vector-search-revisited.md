@@ -9,7 +9,7 @@ category: Interactive demo + retrieval engineering
 canonicalUrl: https://fieldday.dev/work/algolia-vector-search-revisited/
 ctas:
   - label: Try the interactive demo
-    href: https://authorscollective.org/applets/v1/preview.html#vector-search-revisited
+    href: https://www.authorscollective.org/applets/v1/vector-search-revisited-preview.html
   - label: Read the Authors Collective case study
     href: https://authorscollective.org/work/algolia-vector-search-revisited/
 facts:
@@ -65,4 +65,4 @@ This is a small recorded comparison, not a vendor benchmark or a live Algolia se
 
 ## Keep exploring
 
-[Try the interactive demo](https://authorscollective.org/applets/v1/preview.html#vector-search-revisited) or read the [Authors Collective case study](https://authorscollective.org/work/algolia-vector-search-revisited/) for the editorial approach. The linked feature statements come from [New Balance](https://www.newbalance.com/pd/fresh-foam-x-1080v14/M1080V14-47512-PMG-NA-PR.html), [ASICS](https://www.asics.com/ph/en-ph/gel-nimbus-27/p/1011B958-300.html), and [Saucony](https://www.saucony.com/UK/en_GB/ride-18/59943M.html).
+[Try the interactive demo](https://www.authorscollective.org/applets/v1/vector-search-revisited-preview.html) or read the [Authors Collective case study](https://authorscollective.org/work/algolia-vector-search-revisited/) for the editorial approach. The linked feature statements come from [New Balance](https://www.newbalance.com/pd/fresh-foam-x-1080v14/M1080V14-47512-PMG-NA-PR.html), [ASICS](https://www.asics.com/ph/en-ph/gel-nimbus-27/p/1011B958-300.html), and [Saucony](https://www.saucony.com/UK/en_GB/ride-18/59943M.html).
